@@ -15,7 +15,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/FatturaElettronica/FatturaElettronica.NET/blob/e2dbc3ae69322c4b000dbec3fc8fe66f2aa155c3/docs/changelog.md/#L1">
+      <meta name="docfx:docurl" content="https://github.com/FatturaElettronica/FatturaElettronica.NET/blob/353bf3a2dd4983f3be86f52f9613f4c0d38bab80/docs/changelog.md/#L1">
   </head>
 
   <script type="module">
@@ -80,6 +80,16 @@
 
 <h2 id="in-development">In Development</h2>
 <h2 id="stable">Stable</h2>
+<h3 id="v-412">v 4.1.2</h3>
+<p>Released on December 29, 2026</p>
+<ul>
+<li>fix: <code>FatturaBase.CreateInstanceFromXml</code> solleva <code>NotAnInvoiceException</code> (derivata da <code>FormatException</code>) se l'XML non contiene una fattura elettronica (ad esempio file metadati o ricevute dello SdI), invece di restituire una <code>FatturaOrdinaria</code> vuota (<a href="https://github.com/FatturaElettronica/FatturaElettronica.NET/issues/446">#446</a>).</li>
+</ul>
+<h3 id="v-411">v 4.1.1</h3>
+<p>Released on December 3, 2026</p>
+<ul>
+<li>fix: le tabelle (<code>Tabelle.*.List</code>) sono ordinate per codice. Prima seguivano l'ordine interno del <code>ResourceSet</code>, non quello del file: per esempio RF21 compariva prima di RF20.</li>
+</ul>
 <h3 id="v-410">v 4.1.0</h3>
 <p>Released on December 3, 2026</p>
 <ul>
@@ -972,7 +982,7 @@ aggiornate.</li>
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/FatturaElettronica/FatturaElettronica.NET/blob/e2dbc3ae69322c4b000dbec3fc8fe66f2aa155c3/docs/changelog.md/#L1" class="edit-link">Edit this page</a>
+          <a href="https://github.com/FatturaElettronica/FatturaElettronica.NET/blob/353bf3a2dd4983f3be86f52f9613f4c0d38bab80/docs/changelog.md/#L1" class="edit-link">Edit this page</a>
         </div>
 
         <div class="next-article d-print-none border-top" id="nextArticle"></div>
